@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./Images/logo.jpg">
+    <link rel="stylesheet" href="FinanceTrackerHomepage.css">
+    <title> Personal Finance Tracker</title>
+</head>
+<body>
+    <nav class="title">
+        <h5>Finance Tracker</h5>
+    </nav>
+   <div class="MainNav">
+        <ul  class="list" type="none">
+          
+        <li class="income" >Income
+       <div class="dropdown">
+        <ul>
+        <li>
+          <a href="#">Income Range  by Category</a>
+          <a href="#">Monthly salary</a>
+          <a href="#">Customizable Income Sources</a>
+        </li>
+      </ul>
+     
+    
+      </div> 
+        </li> 
+        <li>Expenses
+           <div class="dropdown1">
+            <ul>
+        <li>
+         <a href="#">Education </a>
+         <a href="#">Debt Payment</a>
+         <a href="#">Transportation</a>
+         <a href="#">Food & Groceries</a>
+         <a href="#">Savings & Invesments</a>
+        </li>
+        </ul>
+        
+      
+      </div> 
+        </li>
+        <li>Budget
+           <div class="dropdown2">
+            <ul>
+            <li>
+              <a href="#">Essentials</a>
+              <a href="#">Money Management</a>
+            </li>
+            </ul>
+            
+          
+                  
+          </div>  
+        </li>
+        <li>Transaction 
+           <div class="dropdown3">
+            <ul>
+            <li>
+              <a href="#">History</a>
+              <a href="#">Payment history</a>
+            </li>
+          </ul>
+          
+
+          </div>  
+        </li>
+        <li>Set financial Goals
+          <div class="dropdown4">
+            <ul>
+            <li>
+              <a href="#"> Savings</a>
+              <a href="#">Income Goals</a>
+              <a href="#">Invesment Goals</a>
+            </li>
+            </ul>
+            
+          
+          </div> 
+        </li>
+        
+    </div>
+      
+
+        <style>
+          .image-container {
+            position: relative;
+            text-align: center;
+            color: white;
+            
+          }
+        
+          .image-container img {
+            width: 100%;
+            height: 500px;
+            filter: blur(5px);
+          }
+          
+          .image-text {
+            position: absolute;
+            top: 170px;
+            left:100px;
+           
+            right: 100px;
+            /* transform: translate(-50%, -50%); */
+            background-color: rgba(4, 4, 4, 0.5); /* Add a translucent background for better visibility */
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 20px;
+            
+          }
+        </style>
+
+
+<section class="SalaryTask">
+  <div class="Salary">
+      <input type="text" id="Salary_Input" placeholder="Enter Your Salary">
+      <button id="setSalaryBtn">Set Salary</button>
+      <p id="salaryMessage"></p>
+  </div>
+
+
+  <section class="ExpenseTask">
+    <div class="Expense">
+        <input type="text" id="Expense_Description" placeholder="Expense Description">
+        <input type="text" id="Add_Expense" placeholder="Expense Amount">
+        <button id="addExpenseBtn">Add Expense</button>
+        <p id="expenseMessage"></p>
+        <div class="expense-list" id="expenseList">
+          
+            <h3>Expense Details</h3>
+            <ul id="expenseDetails"></ul>
+        </div>
+    </div>
+  </section>
+</section>
+
+
+
+        <section class="image-container">
+          <img src="./Images/Savycom.jpeg" alt="Income Image" >
+          <div class="image-text">
+            <p>Track your income effectively. Identify your income sources and analyze your earnings to stay financially healthy.
+              Income is the total amount of money you earn from various sources. This could include salary, freelance work, investments, 
+              or any other form of earning.
+              Always track both active (like salary) and passive (like rental income) income sources.
+              Consider creating a separate category for irregular or one-time income sources.
+              Setting an income goal can motivate you to increase earnings or optimize your current sources.
+            </p>
+          </div>
+        </section>
+        
+        <section class="image-container">
+          <img src="./Images/Budgettracking.png" alt="Budget Image">
+          
+          <div class="image-text">
+            <p>Plan your budget wisely. Allocate resources for essentials, savings, and personal goals to achieve financial stability.
+              A budget is a plan for your income and expenses over a period of time. It helps you allocate funds efficiently across 
+              various needs such as savings, essentials, and discretionary spending.
+              Use the 50/30/20 rule: 50% of your income should go towards essentials (like rent and bills), 30% for discretionary spending
+               (like entertainment
+               and dining out), and 20% for savings or debt repayment.
+              Track your spending using apps or tools to get a clear picture of where your money goes.
+              Regularly review and update your budget to accommodate any changes in your lifestyle or financial goals.
+
+            </p>
+          </div>
+        </section>
+        
+        <section class="image-container">
+          <img src="./Images/istock.jpeg" alt="Money Management Image">
+          <div class="image-text">
+            <p>Master money management. Prioritize expenses, manage investments, and build a sustainable financial future.
+              Money management involves organizing your finances, controlling your spending, and optimizing your savings and investments.
+               It's about making your money work for you, rather than just getting by.
+               Start with small, manageable savings goals and gradually increase them as you get more comfortable.
+                Pay off high-interest debts first to free up more money for savings and investments.
+                Consider diversifying your investments to minimize risk and maximize returns over time.
+                Automate savings by setting up recurring transfers to your savings or investment accounts.
+            </p>
+          </div>
+        </section>
+        
+
+ <div class="footer">
+<h5> Personal Finance Tracker || Conatct || Security || Terms of Services ||Privacy Policy </h5>
+ </div>
+ 
+ <script src="FinanceTrackerHomepage.js"></script>
+</body>
+</html>

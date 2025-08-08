@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./Images/logo.jpg">
+    <title> Personal Finance Tracker</title>
+    
+    <style>
+        *{
+    margin: 0px;
+    padding: 0px;
+         }
+.container{
+height: 250px;
+width: 300px;
+background-color: rgb(117, 169, 185);
+margin-top: 150px;
+margin-left: 400px;
+/* background-image: url(./Images/backgroundimage.jpg); */
+background-repeat: no-repeat;
+background-size: 300px;
+padding-top: 10px;
+box-shadow: 5px 5px 5px 5px;
+border-radius: 20px;
+}
+#username{
+    height: 20px;
+    width: 150px;
+    margin-top: 40px;
+    margin-left: 80px;
+
+}
+#password{
+    height: 20px;
+    width: 150px;
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-left: 80px;
+}
+#submit{
+    height: 20px;
+    width: 100px;
+    margin-top: 20px;
+    padding-left: 10px;
+    margin-left: 100px;
+    border-radius: 7px;
+    background-color: grey;
+}
+#submit:hover
+{
+background:rgb(54, 91, 222);
+}
+
+h1{
+    margin-left: 100px;
+
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="logincontent" class="con1">
+            <h1>Login</h1>
+            <form id="myform" onsubmit="return login()" >
+          
+                <input type="username" id="username" placeholder="Username" required>
+                <input type="password" id="password" placeholder="password" required>
+            <button id="submit" >login</button>
+        </form>
+        </div>
+    </div>
+    
+
+    <script>
+function login() {
+    var username= document.getElementById("username").value;
+    var password= document.getElementById("password").value;
+
+if(username=="admin" && password=="pass12"){
+   
+    window.location.href="FinanceTrackerHomepage.html"  ;
+   return false;
+
+}
+else{
+   alert("Username or Password is invalid");
+     
+}
+}
+    </script>
+</body>
+</html>
+
+
